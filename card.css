@@ -1,0 +1,59 @@
+.container-aulas {
+    display: flex;
+    flex-wrap: wrap; /* Faz os vídeos pularem para a linha de baixo se não couberem */
+    justify-content: center;
+    gap: 30px; /* Espaço entre os cards */
+    padding: 50px 20px;
+}
+
+.card-video {
+    background-color: #f4f4f4; /* Um cinza bem claro para destacar do fundo branco */
+    width: 350px;
+    border-radius: 8px;
+    overflow: hidden; /* Garante que o vídeo não saia das bordas arredondadas */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Uma sombra leve para dar profundidade */
+    transition: transform 0.3s;
+}
+
+.card-video:hover {
+    transform: translateY(-10px); /* O card "sobe" levemente ao passar o mouse */
+}
+
+/* Deixa o vídeo responsivo dentro do card */
+.video-wrapper iframe {
+    width: 100%;
+    height: 200px; /* Altura fixa para manter o padrão nos 4 vídeos */
+}
+
+.conteudo-card {
+    padding: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.conteudo-card h3 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.conteudo-card p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.btn-aula {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 20px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid red;
+    transition: 0.3s;
+    flex: 1;
+}
+
+.btn-aula:hover {
+    background-color: red;
+    color: white;
+}

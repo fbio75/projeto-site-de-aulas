@@ -1,0 +1,32 @@
+.rodape {
+    padding: 30px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    border: 2px solid red;
+    font-family: Arial, sans-serif;
+}
+
+.sociais {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sociais a {
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.sociais a:hover {
+    padding: 10px 20px;
+    color: wheat;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.sociais a:hover {
+    color: red;
+}
